@@ -12,4 +12,6 @@ Nora comes in once a day. She drove a night bus for thirty years and writes ever
 
 Day 2 she came back and the book added up. She asked if the next fix can come as a file too. Yes, same as the first, three lines under it. She had remembered unlimited free looks, so I corrected that part. Bring the first file back, I look again before charging the $8 if Monday's total is still off. No free second file hiding in the terms. She wrote the correction in the blue notebook herself.
 
-Run `python3 main.py` and it writes the guest book to `entry.txt` in the output folder. Standard library only. The text is the guest book as it stands, word for word. Nora comes back for day 3, and the book grows again.
+Day 3 she asked for a favour I could not do. She wanted a note dated Monday saying the bicycle man's wife's books had been checked. They had not, not by me. I said no to the backdated note and offered one dated today instead, with his wife bringing her own book in. The file she can open again still stands, three lines, $8, and I look again before charging if Monday's $212 is still off. She gave the shop 86 out of 100 over the three days, and she comes in again.
+
+Run `python3 main.py` and it writes the guest book to `entry.txt` in the output folder. Standard library only. The text is the final guest book, all three days, word for word.
